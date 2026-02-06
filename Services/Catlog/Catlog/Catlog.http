@@ -1,0 +1,6 @@
+@Catlog_HostAddress = http://localhost:5254
+
+GET {{Catlog_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
